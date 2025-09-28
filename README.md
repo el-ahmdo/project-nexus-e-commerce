@@ -92,4 +92,4 @@ The Nexus E-Commerce App taught me how to:
 
 ## 🌐 Deployment
 
-The app has been deployed using **Vercel** or **Netlify** for public access. link:
+The app has been deployed using **Vercel** or **Netlify** for public access. link: https://celadon-tartufo-2e7065.netlify.app/
