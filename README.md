@@ -40,6 +40,7 @@ The primary objectives of the Nexus product catalog are:
 ### 1. 🔗 API Data Integration
 
 - Fetch and display product data dynamically from the **DummyJSON API**.
+- I decided on dummy jsom because its part of the project requirement to use an api for fetching and i was unable to find a backend developer from alx that was doing the same prjoject so i got an api with the endpoints online
 - Handle loading states and errors gracefully for a smooth experience.
 
 ### 2. 🧩 Filtering and Sorting
